@@ -59,6 +59,7 @@ export default function Home() {
             Documentation
           </a>
         </div>
+        <a href="/og">See OG Image</a>
       </main>
     </div>
   );
